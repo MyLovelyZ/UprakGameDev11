@@ -6,6 +6,7 @@ local allSoulsCollectedEvent = Instance.new("RemoteEvent")
 allSoulsCollectedEvent.Name = "AllSoulsCollected"
 allSoulsCollectedEvent.Parent = ReplicatedStorage
 
+
 local soulFolder = Workspace:WaitForChild("Souls")
 local totalSouls = #soulFolder:GetChildren()
 
