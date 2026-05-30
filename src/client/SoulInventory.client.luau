@@ -114,7 +114,7 @@ soulsCollected.Changed:Connect(updateCounter)
 soulsToCollect.Changed:Connect(updateCounter)
 
 local function startCountdown()
-	local timeLeft = 300
+	local timeLeft = 20
 
 	while timeLeft >= 0 do
 		if soulsCollected.Value >= soulsToCollect.Value then
@@ -143,8 +143,8 @@ local function startCountdown()
 	player:Kick("Kamu terjebak di dunia mimpi selamanya")
 end
 
-local startEvent = ReplicatedStorage:WaitForChild("StartEvent")
-startEvent.Event:Connect(function()
+local teleportEvent = ReplicatedStorage:WaitForChild("TeleportEvent")
+teleportEvent.Event:Connect(function()
 	updateCounter()
 	counterFrame.Visible = true
 	countdownFrame.Visible = true
